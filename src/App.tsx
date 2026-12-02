@@ -23,6 +23,7 @@ import { Footer } from './components/Footer';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { TermsAndConditions } from './components/TermsAndConditions';
 import { PrivacyPolicy } from './components/PrivacyPolicy';
+import { VictoryMonthBanner } from './components/VictoryMonthBanner';
 import { motion, AnimatePresence } from 'motion/react';
 import { Info, ArrowLeft, Lock } from 'lucide-react';
 
@@ -45,6 +46,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col font-sans selection:bg-sami-red selection:text-white pb-14 lg:pb-0">
+      <VictoryMonthBanner />
       <div className="print:hidden">
         <Header onNavigate={handleNavigate} currentPage={location.pathname} />
         <Navbar 
