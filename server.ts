@@ -22,10 +22,9 @@ async function startServer() {
     }
 
     try {
-      const subPath = (req.params as any)[0] || "video.m3u8";
+      const subPath = (req.params as any)[0] || "index.m3u8";
       const queryString = req.url.includes("?") ? req.url.substring(req.url.indexOf("?")) : "";
-      const qs = queryString.includes("token=") ? queryString : (queryString ? `${queryString}&token=Sami-TV` : "?token=Sami-TV");
-      const targetUrl = `https://bdix.ottking.top:8082/Sami-TV/${subPath}${qs}`;
+      const targetUrl = `https://bdix.ottking.top:8082/Sami-TV-Web/${subPath}${queryString}`;
       
       const upstream = await fetch(targetUrl);
       if (!upstream.ok) {

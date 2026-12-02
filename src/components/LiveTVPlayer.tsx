@@ -13,21 +13,21 @@ interface LiveTVPlayerProps {
   initialMuted?: boolean;
 }
 
-export const DEFAULT_STREAM_URL = ((import.meta as any).env?.VITE_STREAM_URL as string) || "https://bdix.ottking.top:8082/Sami-TV/video.m3u8?token=Sami-TV";
+export const DEFAULT_STREAM_URL = ((import.meta as any).env?.VITE_STREAM_URL as string) || "https://bdix.ottking.top:8082/Sami-TV-Web/index.m3u8";
 
 export const getPlayableUrl = (url: string): string => {
   if (!url) return '';
   // Convert legacy HTTP port 8080 stream to secure origin-relative proxy path if encountered
   if (url.startsWith('http://103.238.115.159:8080/samitv/')) {
     const sub = url.replace('http://103.238.115.159:8080/samitv/', '');
-    return `/api/stream/${sub || 'video.m3u8?token=Sami-TV'}`;
+    return `/api/stream/${sub || 'index.m3u8'}`;
   }
   // If running over HTTPS and URL is insecure HTTP
   if (typeof window !== 'undefined' && window.location.protocol === 'https:' && url.startsWith('http://')) {
     if (url.includes('/samitv/')) {
       const idx = url.indexOf('/samitv/');
       const sub = url.substring(idx + '/samitv/'.length);
-      return `/api/stream/${sub || 'video.m3u8?token=Sami-TV'}`;
+      return `/api/stream/${sub || 'index.m3u8'}`;
     }
   }
   return url;
@@ -256,7 +256,7 @@ export const LiveTVPlayer: React.FC<LiveTVPlayerProps> = ({
                 console.log('Direct BDIX port blocked, attempting proxy fallback...');
                 fallbackTried = true;
                 networkRetryCount = 0;
-                currentUrl = '/api/stream/video.m3u8?token=Sami-TV';
+                currentUrl = '/api/stream/index.m3u8';
                 hls.loadSource(currentUrl);
                 hls.startLoad();
               } else {
@@ -317,7 +317,7 @@ export const LiveTVPlayer: React.FC<LiveTVPlayerProps> = ({
         if (!fallbackTried && currentUrl.includes('bdix.ottking.top:8082')) {
           console.log('Safari native video retry via proxy fallback...');
           fallbackTried = true;
-          currentUrl = '/api/stream/video.m3u8?token=Sami-TV';
+          currentUrl = '/api/stream/index.m3u8';
           video.src = currentUrl;
           video.play().catch(() => {});
           return;
