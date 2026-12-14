@@ -1325,9 +1325,9 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({ news: initialNews, onBac
             <div className="px-8 py-4 border-b-2 border-sami-red bg-gradient-to-r from-slate-50 via-white to-red-50/30 flex items-center justify-between">
               <div className="flex items-center gap-4">
                 <img 
-                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg"
+                  src="/sami_logo.webp"
                   alt="SAMI TV"
-                  className="h-16 w-auto object-contain rounded-lg border border-gray-200 shadow-sm"
+                  className="h-16 w-auto object-contain border border-gray-200 shadow-sm"
                   crossOrigin="anonymous"
                 />
                 <div>
@@ -1402,9 +1402,9 @@ export const NewsDetail: React.FC<NewsDetailProps> = ({ news: initialNews, onBac
             <div className="flex items-center justify-between border-b-2 border-sami-red pb-4 mb-4">
               <div className="flex items-center gap-4">
                 <img 
-                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg"
+                  src="https://iptvlive.stream/logos/204-2-512.webp"
                   alt="SAMI TV"
-                  className="h-16 w-auto object-contain rounded-md border border-gray-200"
+                  className="h-16 w-auto object-contain border border-gray-200"
                 />
                 <div>
                   <h1 className="text-2xl font-black text-gray-900 leading-none">SAMI MULTIMEDIA LTD.</h1>

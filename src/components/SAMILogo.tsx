@@ -15,7 +15,7 @@ export const SAMILogo: React.FC<{ className?: string }> = ({ className }) => {
         className="relative cursor-pointer"
       >
         <img 
-          src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg" 
+          src="https://iptvlive.stream/logos/204-2-512.webp" 
           alt="Sami TV Logo" 
           className="h-24 w-auto object-contain drop-shadow-[0_8px_16px_rgba(204,0,0,0.22)] transition-shadow duration-300 group-hover:drop-shadow-[0_16px_28px_rgba(204,0,0,0.35)]"
           referrerPolicy="no-referrer"

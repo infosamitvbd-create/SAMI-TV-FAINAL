@@ -10,7 +10,7 @@ const AppDownload: React.FC = () => {
   const navigate = useNavigate();
   const [copied, setCopied] = useState(false);
   const downloadUrl = "https://drive.google.com/file/d/1XRi5iMvvtLlyZNg9eYd9HynPS7FYBJi-/view?usp=drive_link";
-  const logoUrl = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg";
+  const logoUrl = "https://iptvlive.stream/logos/204-2-512.webp";
 
   const handleCopyLink = () => {
     navigator.clipboard.writeText(downloadUrl);
@@ -127,7 +127,7 @@ const AppDownload: React.FC = () => {
 
                   <div className="bg-slate-950 rounded-[30px] overflow-hidden p-3 border border-slate-800 flex flex-col items-center justify-between min-h-[360px]">
                     <div className="w-full text-center py-2 border-b border-slate-800">
-                      <img src={logoUrl} alt="Logo" className="h-8 mx-auto object-contain bg-white/90 p-1 rounded-lg" referrerPolicy="no-referrer" />
+                      <img src={logoUrl} alt="Logo" className="h-8 mx-auto object-contain bg-white/90 p-1" referrerPolicy="no-referrer" />
                       <span className="text-[10px] text-red-500 font-extrabold block mt-1">● LIVE STREAMING</span>
                     </div>
 

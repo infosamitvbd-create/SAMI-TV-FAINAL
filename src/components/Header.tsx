@@ -114,9 +114,9 @@ export const Header: React.FC<{
               className="flex items-center gap-2.5 cursor-pointer min-w-0"
             >
               <img
-                src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg"
+                src="https://iptvlive.stream/logos/204-2-512.webp"
                 alt="SAMI TV"
-                className="h-11 sm:h-12 w-auto object-contain rounded-md border border-slate-100 shrink-0"
+                className="h-11 sm:h-12 w-auto object-contain border border-slate-100 shrink-0"
                 referrerPolicy="no-referrer"
               />
               <div className="flex flex-col justify-center border-l border-slate-200 pl-2.5 min-w-0">
@@ -241,9 +241,9 @@ export const Header: React.FC<{
                     className="flex items-center gap-2.5 cursor-pointer"
                   >
                     <img
-                      src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg"
+                      src="https://iptvlive.stream/logos/204-2-512.webp"
                       alt="SAMI TV"
-                      className="h-9 w-auto object-contain rounded-md border border-slate-200"
+                      className="h-9 w-auto object-contain border border-slate-200"
                       referrerPolicy="no-referrer"
                     />
                     <div>

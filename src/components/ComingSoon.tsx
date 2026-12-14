@@ -7,7 +7,7 @@ const ComingSoon: React.FC = () => {
   const navigate = useNavigate();
   const [emailOrPhone, setEmailOrPhone] = useState('');
   const [subscribed, setSubscribed] = useState(false);
-  const logoUrl = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg";
+  const logoUrl = "https://iptvlive.stream/logos/204-2-512.webp";
 
   const handleSubscribe = (e: React.FormEvent) => {
     e.preventDefault();

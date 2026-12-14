@@ -356,7 +356,7 @@ export const OurFamily: React.FC = () => {
                       <div className="flex items-center justify-center gap-2 mb-1">
                         <div className="w-7 h-7 rounded-lg bg-white p-0.5 flex items-center justify-center shadow-md shrink-0">
                           <img 
-                            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg" 
+                            src="https://iptvlive.stream/logos/204-2-512.webp" 
                             alt="Sami TV Logo" 
                             className="w-full h-full object-contain"
                             referrerPolicy="no-referrer"
